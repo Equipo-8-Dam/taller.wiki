@@ -1,4 +1,4 @@
-### Home
+# Home
 
 ## Welcome to the Taller Wiki
 
@@ -12,13 +12,13 @@ This repository is designed to help developers work on Taller, a project develop
 
 ### Contributing
 
-# API Documentation
+### API Documentation
 
-## Troubleshooting & FAQs
+### Troubleshooting & FAQs
 
 ## Installation Guide
 
-# Prerequisites
+### Prerequisites
 
 Before installing, ensure you have the following installed:
 
@@ -28,7 +28,7 @@ Before installing, ensure you have the following installed:
 
 Any other necessary tools
 
-# Installation Steps
+### Installation Steps
 
 1.Clone the repository:
 
@@ -70,7 +70,7 @@ npx sequelize-cli dbmigrate
 server should be runnig in port 5000 of your localhost.
 
 
-# Running the Project
+### Running the Project
 
 server should be runnig in port 5000 of your localhost.
 After installation server should be runnig in port 5000 of your localhost.
@@ -85,7 +85,7 @@ Developed by:
 
 We welcome contributions! Follow these steps to contribute:
 
-# Steps to Contribute
+### Steps to Contribute
 
 Fork the repository.
 
@@ -105,21 +105,21 @@ Create a Pull Request (PR) and describe your changes.
 
 
 
-## Troubleshooting & FAQs
+### Troubleshooting & FAQs
 
 Common Issues
 
-# Issue 1: Installation Errors
+Issue 1: Installation Errors
 
 Solution: Ensure all dependencies are installed and environment variables are correctly set.
 
-# Issue 2: Application Not Starting
+Issue 2: Application Not Starting
 
 Solution: Check logs using:
 
 [Log command]  # Example: npm run logs or docker logs container_name
 
-## Issue 3: Database Connection Failed
+Issue 3: Database Connection Failed
 
 Solution: Ensure the database is running and credentials in .env are correct.
 
