@@ -6,15 +6,15 @@ This repository is designed to help developers work on Taller, a project develop
 
 ## Table of Contents
 
-#Installation Guide
+# Installation Guide
 
-#Usage Guide
+# Usage Guide
 
-#Contributing
+# Contributing
 
-#API Documentation
+# API Documentation
 
-##Troubleshooting & FAQs
+## Troubleshooting & FAQs
 
 ## Installation Guide
 
