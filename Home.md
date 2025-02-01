@@ -61,7 +61,7 @@ DB_DATABASE=venta_vehiculos
 DB_HOST=127.0.0.1
 
 
-4. Run the application:
+4 .Run the application:
 
 cd backend
 
