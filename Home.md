@@ -4,13 +4,13 @@
 
 This repository is designed to help developers work on Taller, a project developed by Equipo 8 DAM. Here, you'll find essential documentation to help you set up, use, and contribute to the project.
 
-## Table of Contents
+### Table of Contents
 
-# Installation Guide
+### Installation Guide
 
-# Usage Guide
+### Usage Guide
 
-# Contributing
+### Contributing
 
 # API Documentation
 
