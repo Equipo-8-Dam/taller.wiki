@@ -41,30 +41,47 @@ cd taller
 
 3.Set up environment variables (if needed):
 
-cp .env.example .env
-nano .env
+Create a file.env in the folder backend ad add the next.
+
+PORT=5000
+
+DB_DIALECT=sqlite
+
+DB_STORAGE=src/database.sqlite
+
+DB_USERNAME=root
+
+DB_PASSWORD=
+
+DB_DATABASE=venta_vehiculos
+
+DB_HOST=127.0.0.1
 
 4. Run the application:
 
-[Run command]  # Example: npm start or python main.py
+cd backend
 
-## Usage Guide
+npm install
+
+Execute next comand to creat the database and apply the migration.
+
+npx sequelize-cli dbmigrate
+
+server should be runnig in port 5000 of your localhost.
+
 
 # Running the Project
 
-After installation, use the following command to start the application:
+server should be runnig in port 5000 of your localhost.
+After installation server should be runnig in port 5000 of your localhost.
 
-[Run command]
 
-# Basic Features
-
-Feature 1 - Explanation
-
-Feature 2 - Explanation
-
-Feature 3 - Explanation
 
 ## Contributing
+Developed by:
+ Ibone
+ Guillermo
+ David
 
 We welcome contributions! Follow these steps to contribute:
 
@@ -86,14 +103,7 @@ git push origin feature-branch
 
 Create a Pull Request (PR) and describe your changes.
 
-## API Documentation
 
-(If applicable, list available API endpoints and their usage.)
-
-Example:
-
-GET /api/example
-Response: { "message": "Hello World" }
 
 ## Troubleshooting & FAQs
 
