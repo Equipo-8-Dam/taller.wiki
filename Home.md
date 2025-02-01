@@ -30,14 +30,17 @@ Any other necessary tools
 
 ### Installation Steps
 
+
 1.Clone the repository:
 
 git clone https://github.com/Equipo-8-Dam/taller.git
 cd taller
 
+
 2.Install dependencies:
 
 [Installation command]  # Example: npm install or pip install -r requirements.txt
+
 
 3.Set up environment variables (if needed):
 
@@ -57,6 +60,7 @@ DB_DATABASE=venta_vehiculos
 
 DB_HOST=127.0.0.1
 
+
 4. Run the application:
 
 cd backend
@@ -68,6 +72,7 @@ Execute next comand to creat the database and apply the migration.
 npx sequelize-cli dbmigrate
 
 server should be runnig in port 5000 of your localhost.
+
 
 
 ### Running the Project
